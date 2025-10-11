@@ -1,6 +1,6 @@
 import axios from "axios";
 
 export const axiosConfig = axios.create({
-    baseURL: 'http://localhost:3000/'
+    baseURL: 'https://api-peliculas-nub2.onrender.com'
 })
 
